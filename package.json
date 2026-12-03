@@ -8,7 +8,7 @@
     "test": "node --import tsx --test"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "openai": "^4.77.0"
   },
   "devDependencies": {
