@@ -156,7 +156,7 @@ Our pipeline handles the upstream problem ConvoKit doesn't: raw transcript → s
 - **Judge calibration.** weval's [methodology](https://github.com/weval-org/app/blob/main/docs/METHODOLOGY.md) — consensus judging + Krippendorff's α reliability bands + bias countermeasures — is prior art for grounding any LLM-as-judge scoring added here.
 - **Transcript conformance.** The [authored-transcript scope probe](./interop/weval/) distinguishes the broken assistant-ending CLI authoring path from the separate public API, and shows that the shared evaluator scores the latest authored response with the conversation retained as context.
 
-CIP run weval and have been a proposed validation partner for the OFL eval suite. See the [weval wiki page](https://wiki.openfac.org/evals/weval) and the [blueprint format](https://github.com/weval-org/app/blob/main/docs/BLUEPRINT_FORMAT.md).
+CIP run weval and are OFL's partner on rubrics for AI facilitation and other deliberative products. Harmonica is the first product these evals run in. See the [weval wiki page](https://wiki.openfac.org/evals/weval) and the [blueprint format](https://github.com/weval-org/app/blob/main/docs/BLUEPRINT_FORMAT.md).
 
 ### Other References
 
